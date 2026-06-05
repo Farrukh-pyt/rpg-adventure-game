@@ -1,2 +1,18 @@
-# rpg-adventure-game
-A text-based RPG game written in Python where the player fights monsters, earns gold and experience, levels up, and improves their character.
+# RPG Adventure Game
+
+This is a text-based RPG game built in Python.
+
+The player fights monsters, earns experience, collects gold, buys potions, and levels up.
+
+## Features
+
+- Character progression
+- Combat system
+- Experience and leveling
+- Shop system
+- Inventory
+- Gold economy
+
+## Author
+
+Farrukh
